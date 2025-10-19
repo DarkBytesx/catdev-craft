@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM Crafting System</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div id="crafting-container" class="hidden">
+        <!-- Header -->
+        <div class="crafting-header">
+            <div class="header-left">
+                <i class="fas fa-hammer header-icon"></i>
+                <h1>Crafting Station</h1>
+            </div>
+            <div class="header-right">
+                <button id="close-btn" class="close-button" title="Close (ESC)">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Player Progress -->
+        <div class="progress-section">
+            <div class="level-info">
+                <div class="level-badge">
+                    <i class="fas fa-star"></i>
+                    <span id="player-level">1</span>
+                </div>
+                <div class="xp-info">
+                    <div class="xp-text">
+                        <span id="current-xp">0</span> / <span id="next-xp">100</span> XP
+                    </div>
+                    <div class="xp-bar">
+                        <div id="xp-progress" class="xp-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Level Tabs -->
+        <div class="level-tabs">
+            <div id="level-tabs-container"></div>
+        </div>
+
+        <!-- Recipes Container -->
+        <div class="recipes-container">
+            <div id="recipes-grid"></div>
+        </div>
+
+        <!-- Crafting Progress Overlay -->
+        <div id="crafting-overlay" class="crafting-overlay hidden">
+            <div class="crafting-modal">
+                <div class="crafting-icon">
+                    <i class="fas fa-cog fa-spin"></i>
+                </div>
+                <h3 id="crafting-title">Crafting Item...</h3>
+                <div class="progress-bar">
+                    <div id="craft-progress" class="progress-fill"></div>
+                </div>
+                <p id="crafting-status">Please wait...</p>
+                <button id="cancel-craft" class="cancel-button">
+                    <i class="fas fa-times"></i> Cancel
+                </button>
+            </div>
+        </div>
+
+        <!-- Notification Container -->
+        <div id="notification-container"></div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
